@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Grafika & Web Design</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="#" class="logo">PORTFOLIO<span>.</span></a>
+            <nav>
+                <a href="#projekty">Projekty</a>
+                <a href="#o-mnie">Umiejętności</a>
+                <a href="#kontakt">Kontakt</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <p class="badge">Grafika 2D • DTP • Front-End</p>
+            <h1>Projektuję nowoczesne identyfikacje wizualne i strony WWW.</h1>
+            <p class="hero-sub">Łączę wiedzę z zakresu przygotowania do druku (DTP) z nowoczesnym projektowaniem cyfrowym i kodowaniem stron internetowych.</p>
+            <a href="#projekty" class="btn-primary">Zobacz realizacje</a>
+        </div>
+    </section>
+
+    <section id="projekty" class="projects">
+        <div class="container">
+            <h2 class="section-title">Wybrane projekty</h2>
+            <div class="projects-grid">
+
+                <!-- PROJEKT 1 - Logo - Kronos -->
+                <article class="card" onclick="openLightbox('img/01_kronos_branding.jpg', 'KRONOS – Identyfikacja wizualna (Projekt koncepcyjny)')">
+                    <div class="card-img">
+                        <img src="img/01_kronos_branding.jpg" alt="KRONOS Identyfikacja wizualna">
+                        <div class="overlay"><span>Powiększ projekt</span></div>
+                    </div>
+                    <div class="card-body">
+                        <span class="tag">Inkscape • Photoshop • Branding</span>
+                        <h3>KRONOS – Identyfikacja wizualna</h3>
+                        <p>Projekt koncepcyjny logo wektorowego, palety kolorystycznej oraz wizualizacji na materiałach drukowanych.</p>
+                    </div>
+                </article>
+
+                <!-- PROJEKT 2 - Banery - Apex Gym -->
+                <article class="card" onclick="openLightbox('img/02_kampania_reklamowa.jpg', 'APEX GYM – Kampania reklamowa Social Media & Web (Projekt koncepcyjny)')">
+                    <div class="card-img">
+                        <img src="img/02_kampania_reklamowa.jpg" alt="APEX GYM Kampania reklamowa">
+                        <div class="overlay"><span>Powiększ projekt</span></div>
+                    </div>
+                    <div class="card-body">
+                        <span class="tag">Photoshop • Social Media • Ads</span>
+                        <h3>APEX GYM – Kampania reklamowa</h3>
+                        <p>Seria spójnych kreacji reklamowych (format poziomy Web oraz kwadratowy post Social Media).</p>
+                    </div>
+                </article>
+
+                <!-- PROJEKT 3 - Plakat - Night Drive -->
+                <article class="card" onclick="openLightbox('img/03_plakat_wydarzenia.jpg', 'NIGHT DRIVE 2027 – Plakat promocyjny wydarzenia (Projekt koncepcyjny)')">
+                    <div class="card-img">
+                        <img src="img/03_plakat_wydarzenia.jpg" alt="NIGHT DRIVE Plakat wydarzenia">
+                        <div class="overlay"><span>Powiększ projekt</span></div>
+                    </div>
+                    <div class="card-body">
+                        <span class="tag">Photoshop • Fotomontaż • Poster</span>
+                        <h3>NIGHT DRIVE – Plakat wydarzenia</h3>
+                        <p>Koncepcja plakatu promocyjnego z korekcją barwną, obróbką światła oraz nowoczesną typografią.</p>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="o-mnie" class="skills">
+        <div class="container">
+            <h2 class="section-title">Narzędzia i technologie</h2>
+            <div class="skills-grid">
+                <div class="skill-box">
+                    <h3>Grafika & Poligrafia</h3>
+                    <p>Adobe Photoshop, Inkscape, grafika wektorowa i rastrowa, przygotowanie plików do druku (DTP, CMYK, spady, 300 DPI) oraz pod internet (RGB).</p>
+                </div>
+                <div class="skill-box">
+                    <h3>Web Development</h3>
+                    <p>HTML5, CSS3 (Flexbox, Grid, RWD), podstawy JavaScript, optymalizacja grafik pod WWW, praca z Git i GitHub.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="kontakt" class="footer">
+        <div class="container">
+            <h2>Zapraszam do kontaktu</h2>
+            <p>Masz pytania dotyczące projektów lub współpracy? Napisz wiadomość.</p>
+            <a href="mailto:dkacper15@gmail.com" class="btn-outline">dkacper15@gmail.com</a>
+            <p class="copyright">&copy; 2026 Portfolio. Wszelkie prawa zastrzeżone.</p>
+        </div>
+    </footer>
+
+    <!-- LIGHTBOX -->
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+        <span class="close-btn">&times;</span>
+        <img id="lightbox-img" src="" alt="Podgląd projektu">
+        <p id="lightbox-caption"></p>
+    </div>
+
+    <script>
+        function openLightbox(src, caption) {
+            document.getElementById('lightbox-img').src = src;
+            document.getElementById('lightbox-caption').textContent = caption;
+            document.getElementById('lightbox').classList.add('active');
+        }
+        function closeLightbox() {
+            document.getElementById('lightbox').classList.remove('active');
+        }
+    </script>
+
+</body>
+</html>
